@@ -37,4 +37,4 @@ Constella Chat operates on a real-time event architecture. When a user sends a m
 
 The core source code of Constella Chat is currently **proprietary and hosted in a private repository** to protect intellectual property. 
 
-For inquiries, partnerships, or architectural breakdown, feel free to reach out via [Twitter/X](SEU_LINK_DO_TWITTER) or open an issue in this public documentation hub.
+For inquiries, partnerships, or architectural breakdown, feel free to reach out via [Twitter/X](https://x.com/TandorilX) or open an issue in this public documentation hub.
